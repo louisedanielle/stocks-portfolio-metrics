@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# hk-stocks-portfolio-metrics
-=======
 # Stocks Portfolio Dashboard
 
 An interactive Streamlit dashboard for exploring risk metrics of Hong Kong and US equities.
